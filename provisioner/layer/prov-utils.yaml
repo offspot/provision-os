@@ -1,0 +1,12 @@
+# METABEGIN
+# X-Env-Layer-Name: prov-utils
+# X-Env-Layer-Version: 1.0.0
+# X-Env-Layer-Category: layer
+# X-Env-Layer-Desc: 
+# X-Env-Layer-Requires: prov-base
+# METAEND
+---
+mmdebstrap:
+  packages:
+    - nvme-cli
+    - smartmontools

@@ -48,6 +48,7 @@ layer:
   - prov-locales
   - prov-deps
   - prov-kiosk
+  - prov-utils
 
 splash:
   image_path: ${@SRCROOT}/splash.tga
